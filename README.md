@@ -301,6 +301,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [0728-self-dividing-numbers](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0728-self-dividing-numbers/) | Easy |
 | [0877-stone-game](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0877-stone-game/) | Medium |
 | [1025-divisor-game](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1025-divisor-game/) | Easy |
+| [1201-ugly-number-iii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1201-ugly-number-iii/) | Medium |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1317-convert-integer-to-the-sum-of-two-no-zero-integers/) | Easy |
@@ -438,6 +439,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [0540-single-element-in-a-sorted-array](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
 | [0704-binary-search](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0704-binary-search/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0875-koko-eating-bananas/) | Medium |
+| [1201-ugly-number-iii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1201-ugly-number-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
@@ -575,6 +577,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0258-add-digits/) | Easy |
+| [1201-ugly-number-iii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1201-ugly-number-iii/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2427-number-of-common-factors](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2427-number-of-common-factors/) | Easy |
@@ -680,6 +683,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1201-ugly-number-iii/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3461-check-if-digits-are-equal-in-string-after-operations-i/) | Easy |
 ## Pigeonhole Principle
@@ -771,10 +775,12 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1201-ugly-number-iii/) | Medium |
 | [2427-number-of-common-factors](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2427-number-of-common-factors/) | Easy |
 ## Greatest Common Divisor
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1201-ugly-number-iii/) | Medium |
 | [2427-number-of-common-factors](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2427-number-of-common-factors/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -859,4 +865,12 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1201-ugly-number-iii/) | Medium |
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1201-ugly-number-iii/) | Medium |
 <!---LeetCode Topics End-->
