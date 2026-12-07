@@ -313,6 +313,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [1025-divisor-game](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1025-divisor-game/) | Easy |
 | [1201-ugly-number-iii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1201-ugly-number-iii/) | Medium |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1317-convert-integer-to-the-sum-of-two-no-zero-integers](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1317-convert-integer-to-the-sum-of-two-no-zero-integers/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
@@ -780,6 +781,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [0083-remove-duplicates-from-sorted-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0092-reverse-linked-list-ii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0092-reverse-linked-list-ii/) | Medium |
 | [0206-reverse-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0206-reverse-linked-list/) | Easy |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
