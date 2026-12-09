@@ -97,6 +97,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2148-count-elements-with-strictly-smaller-and-greater-elements/) | Easy |
 | [2149-rearrange-array-elements-by-sign](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2256-minimum-average-difference](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2256-minimum-average-difference/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2404-most-frequent-even-element](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2455-average-value-of-even-numbers-that-are-divisible-by-three/) | Easy |
@@ -178,6 +179,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [1832-check-if-the-sentence-is-pangram](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2351-first-letter-to-appear-twice](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [2404-most-frequent-even-element](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2404-most-frequent-even-element/) | Easy |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
@@ -254,6 +256,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2138-divide-a-string-into-groups-of-size-k](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2138-divide-a-string-into-groups-of-size-k/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2351-first-letter-to-appear-twice](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2586-count-the-number-of-vowel-strings-in-range/) | Easy |
@@ -645,6 +648,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0459-repeated-substring-pattern](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0459-repeated-substring-pattern/) | Easy |
+| [2301-match-substring-after-replacement](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2301-match-substring-after-replacement/) | Hard |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
