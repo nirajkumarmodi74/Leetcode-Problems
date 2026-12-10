@@ -828,6 +828,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0595-big-countries](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0595-big-countries/) | Easy |
+| [0627-swap-sex-of-employees](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0627-swap-sex-of-employees/) | Easy |
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
