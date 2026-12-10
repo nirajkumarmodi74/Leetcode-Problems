@@ -50,6 +50,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [0628-maximum-product-of-three-numbers](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0645-set-mismatch](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0645-set-mismatch/) | Easy |
 | [0704-binary-search](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0704-binary-search/) | Easy |
+| [0705-design-hashset](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0705-design-hashset/) | Easy |
 | [0821-shortest-distance-to-a-character](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0821-shortest-distance-to-a-character/) | Easy |
 | [0867-transpose-matrix](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0867-transpose-matrix/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0875-koko-eating-bananas/) | Medium |
@@ -169,6 +170,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [0500-keyboard-row](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0500-keyboard-row/) | Easy |
 | [0567-permutation-in-string](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0567-permutation-in-string/) | Medium |
 | [0645-set-mismatch](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0645-set-mismatch/) | Easy |
+| [0705-design-hashset](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0705-design-hashset/) | Easy |
 | [0771-jewels-and-stones](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0771-jewels-and-stones/) | Easy |
 | [0884-uncommon-words-from-two-sentences](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0884-uncommon-words-from-two-sentences/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -810,6 +812,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [0206-reverse-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0445-add-two-numbers-ii/) | Medium |
+| [0705-design-hashset](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0705-design-hashset/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -923,6 +926,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0705-design-hashset](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0705-design-hashset/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 ## Data Stream
 | Problem Name | Difficulty |
@@ -956,4 +960,8 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0705-design-hashset](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0705-design-hashset/) | Easy |
 <!---LeetCode Topics End-->
