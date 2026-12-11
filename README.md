@@ -287,6 +287,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [3884-first-matching-character-from-both-ends](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3921-score-validator](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3921-score-validator/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -410,6 +411,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
