@@ -811,6 +811,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [0203-remove-linked-list-elements](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0328-odd-even-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0328-odd-even-linked-list/) | Medium |
 | [0445-add-two-numbers-ii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0705-design-hashset](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0705-design-hashset/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
