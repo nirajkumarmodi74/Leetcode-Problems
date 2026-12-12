@@ -15,16 +15,11 @@ class Solution {
         }
         ListNode slow = head;
         ListNode fast = head;
-        ListNode prev = slow;
-        while(fast != null){
-            fast = fast.next;
-            if(fast != null){
-                slow = slow.next;
-                fast = fast.next;
-            }
-        }
-        while(prev.next != slow){
-            prev = prev.next;
+        ListNode prev = null;
+        while(fast!= null && fast.next!= null){
+            fast = fast.next.next;
+            prev = slow;
+            slow = slow.next;
         }
         prev.next = prev.next.next;
         return head;
