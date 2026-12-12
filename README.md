@@ -303,6 +303,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0013-roman-to-integer/) | Easy |
@@ -722,6 +723,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0050-powx-n](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0050-powx-n/) | Medium |
 | [0203-remove-linked-list-elements](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0203-remove-linked-list-elements/) | Easy |
@@ -810,6 +812,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0061-rotate-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0061-rotate-list/) | Medium |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
