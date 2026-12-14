@@ -411,6 +411,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [0905-sort-array-by-parity](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1721-swapping-nodes-in-a-linked-list/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [2149-rearrange-array-elements-by-sign](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2441-largest-positive-integer-that-exists-with-its-negative/) | Easy |
@@ -831,6 +832,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [0445-add-two-numbers-ii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0705-design-hashset](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0705-design-hashset/) | Easy |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1721-swapping-nodes-in-a-linked-list/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
