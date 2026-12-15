@@ -834,6 +834,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [0328-odd-even-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0328-odd-even-linked-list/) | Medium |
 | [0445-add-two-numbers-ii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0705-design-hashset](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0705-design-hashset/) | Easy |
+| [0725-split-linked-list-in-parts](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0725-split-linked-list-in-parts/) | Medium |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1290-convert-binary-number-in-a-linked-list-to-integer/) | Easy |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1721-swapping-nodes-in-a-linked-list/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
