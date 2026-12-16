@@ -806,6 +806,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [0094-binary-tree-inorder-traversal](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0098-validate-binary-search-tree](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0144-binary-tree-preorder-traversal](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -839,6 +840,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [0206-reverse-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0206-reverse-linked-list/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0328-odd-even-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0328-odd-even-linked-list/) | Medium |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
 | [0445-add-two-numbers-ii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0445-add-two-numbers-ii/) | Medium |
 | [0705-design-hashset](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0705-design-hashset/) | Easy |
 | [0725-split-linked-list-in-parts](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0725-split-linked-list-in-parts/) | Medium |
@@ -996,4 +998,8 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0705-design-hashset](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0705-design-hashset/) | Easy |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0430-flatten-a-multilevel-doubly-linked-list/) | Medium |
 <!---LeetCode Topics End-->
