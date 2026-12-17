@@ -359,6 +359,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [2582-pass-the-pillow](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2582-pass-the-pillow/) | Easy |
 | [2739-total-distance-traveled](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2739-total-distance-traveled/) | Easy |
 | [2806-account-balance-after-rounded-purchase](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2806-account-balance-after-rounded-purchase/) | Easy |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2816-double-a-number-represented-as-a-linked-list/) | Medium |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
 | [3099-harshad-number](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3099-harshad-number/) | Easy |
 | [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3178-find-the-child-who-has-the-ball-after-k-seconds/) | Easy |
@@ -711,6 +712,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2816-double-a-number-represented-as-a-linked-list/) | Medium |
 | [3174-clear-digits](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3174-clear-digits/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Matrix
@@ -848,6 +850,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1721-swapping-nodes-in-a-linked-list/) | Medium |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
+| [2816-double-a-number-represented-as-a-linked-list](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/2816-double-a-number-represented-as-a-linked-list/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
