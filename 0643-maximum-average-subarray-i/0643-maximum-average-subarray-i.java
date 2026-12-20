@@ -5,14 +5,13 @@ class Solution {
         for(int i=0;i<k;i++){
             sum +=nums[i];
         }
-        double max = sum/(k*1.0);
+        double max = sum;
         n = n-k;
         for(int i=0;i<n;i++){
             sum+=nums[i+k];
             sum-=nums[i];
-            double m = sum/(k*1.0);
-            max = Math.max(max,m);
+            max = Math.max(max,sum);
         }
-        return max;
+        return max/k;
     }
 }
