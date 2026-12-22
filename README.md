@@ -910,6 +910,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [0039-combination-sum](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0040-combination-sum-ii/) | Medium |
 | [0051-n-queens](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0051-n-queens/) | Hard |
+| [0052-n-queens-ii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0052-n-queens-ii/) | Hard |
 | [0078-subsets](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0090-subsets-ii/) | Medium |
 | [0216-combination-sum-iii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0216-combination-sum-iii/) | Medium |
@@ -941,6 +942,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | ------- | ------- |
 | [0037-sudoku-solver](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0037-sudoku-solver/) | Hard |
 | [0051-n-queens](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0051-n-queens/) | Hard |
+| [0052-n-queens-ii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0052-n-queens-ii/) | Hard |
 ## Dancing Links
 | Problem Name | Difficulty |
 | ------- | ------- |
