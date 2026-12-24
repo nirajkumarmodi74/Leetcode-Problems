@@ -338,6 +338,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [0202-happy-number](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0202-happy-number/) | Easy |
 | [0258-add-digits](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0258-add-digits/) | Easy |
 | [0263-ugly-number](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0263-ugly-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0319-bulb-switcher/) | Medium |
 | [0367-valid-perfect-square](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0367-valid-perfect-square/) | Easy |
 | [0412-fizz-buzz](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0412-fizz-buzz/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0445-add-two-numbers-ii/) | Medium |
@@ -547,6 +548,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0319-bulb-switcher](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0319-bulb-switcher/) | Medium |
 | [1025-divisor-game](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/1025-divisor-game/) | Easy |
 | [3674-minimum-operations-to-equalize-array](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3674-minimum-operations-to-equalize-array/) | Easy |
 ## Game Theory
