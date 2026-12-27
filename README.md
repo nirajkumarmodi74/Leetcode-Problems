@@ -906,6 +906,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0181-employees-earning-more-than-their-managers](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0181-employees-earning-more-than-their-managers/) | Easy |
 | [0595-big-countries](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0595-big-countries/) | Easy |
 | [0627-swap-sex-of-employees](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0627-swap-sex-of-employees/) | Easy |
 ## Euclidean Algorithm
