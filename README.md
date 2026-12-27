@@ -306,6 +306,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3894-traffic-signal-color/) | Easy |
 | [3921-score-validator](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3921-score-validator/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 | [3983-subsequence-after-one-replacement](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3983-subsequence-after-one-replacement/) | Medium |
@@ -402,6 +403,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [3875-construct-uniform-parity-array-i](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [3894-traffic-signal-color](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3894-traffic-signal-color/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -660,6 +662,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [3813-vowel-consonant-score](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3813-vowel-consonant-score/) | Easy |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3894-traffic-signal-color/) | Easy |
 | [3921-score-validator](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3921-score-validator/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
