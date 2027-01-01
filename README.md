@@ -511,6 +511,7 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | [0162-find-peak-element](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0162-find-peak-element/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
+| [0278-first-bad-version](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0350-intersection-of-two-arrays-ii](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0350-intersection-of-two-arrays-ii/) | Easy |
@@ -1068,4 +1069,8 @@ Daily solutions for LeetCode problems to track consistency, improve problem-solv
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/nirajkumarmodi74/Leetcode-Problems/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
